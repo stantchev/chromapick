@@ -140,7 +140,7 @@ All math runs locally. Nothing leaves your browser.
 ## Contributing
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/chromapick.git
+git clone https://github.com/stantchev/chromapick.git
 cd chromapick
 
 # No build step. No bundler. No node_modules.
